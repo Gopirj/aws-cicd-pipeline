@@ -111,7 +111,7 @@ aws-cicd-pipeline/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/aws-cicd-pipeline.git
+git clone https://github.com/Gopirj/aws-cicd-pipeline.git
 cd aws-cicd-pipeline
 npm install
 ```
