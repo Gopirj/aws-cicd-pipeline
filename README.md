@@ -37,7 +37,7 @@ flowchart LR
     style G fill:#d4edda
 ```
 
-One push to GitHub triggers a chain of automated checks and builds that ends with the app running live on a real AWS server — no manual file copying required.
+One push to GitHub triggers a chain of automated checks and builds that ends with the app running live on a real AWS server — no manual file copying required. 
 
 ---
 
